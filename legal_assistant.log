@@ -1,0 +1,1864 @@
+2026-04-28 00:43:06,247 - __main__ - INFO - ============================================================
+2026-04-28 00:43:06,247 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 00:43:06,247 - __main__ - INFO - ============================================================
+2026-04-28 00:43:06,250 - __main__ - INFO - Pipeline created successfully
+2026-04-28 00:43:06,253 - agent - INFO - Starting retrieve phase with question: I want know about a few legal terms any 3 terms with explanation...
+2026-04-28 00:43:06,253 - agent - INFO - Starting vectorstore setup
+2026-04-28 00:43:06,253 - agent - INFO - Loading PDF from: ./data/1333523681_951.pdf
+2026-04-28 00:43:06,383 - agent - INFO - PDF opened successfully with 222 pages
+2026-04-28 00:43:20,843 - agent - INFO - Pages extracted: 222
+2026-04-28 00:43:20,854 - agent - INFO - Chunks created: 707
+2026-04-28 00:43:23,267 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 00:46:51,700 - agent - INFO - Vectorstore persisted successfully
+2026-04-28 00:46:51,746 - agent - INFO - Retrieved 3 documents.
+2026-04-28 00:46:51,747 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 00:47:23,406 - agent - INFO - Generated answer (attempt 1): No response.
+2026-04-28 00:47:23,407 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 00:47:34,355 - agent - INFO - Validation result: INVALID
+2026-04-28 00:47:34,355 - agent - INFO - Validation parsed as: False
+2026-04-28 00:47:34,355 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 00:47:34,355 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 00:47:45,022 - agent - INFO - Generated answer (attempt 2): No response.
+2026-04-28 00:47:45,023 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 00:47:56,039 - agent - INFO - Validation result: INVALID
+2026-04-28 00:47:56,039 - agent - INFO - Validation parsed as: False
+2026-04-28 00:47:56,039 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 00:47:56,039 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 00:48:06,778 - agent - INFO - Generated answer (attempt 3): No response.
+2026-04-28 00:48:06,779 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 00:48:17,759 - agent - INFO - Validation result: INVALID
+2026-04-28 00:48:17,759 - agent - INFO - Validation parsed as: False
+2026-04-28 00:48:17,759 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 00:48:17,759 - __main__ - INFO - Pipeline execution completed
+2026-04-28 00:48:17,759 - __main__ - INFO - ============================================================
+2026-04-28 00:48:17,759 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 00:48:17,759 - __main__ - INFO - No response.
+2026-04-28 00:48:17,760 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 00:48:17,760 - __main__ - INFO - INVALID
+2026-04-28 00:48:17,760 - __main__ - INFO - ============================================================
+2026-04-28 00:56:51,567 - __main__ - INFO - ============================================================
+2026-04-28 00:56:51,567 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 00:56:51,567 - __main__ - INFO - ============================================================
+2026-04-28 00:56:51,570 - __main__ - INFO - Pipeline created successfully
+2026-04-28 00:57:14,729 - agent - INFO - Starting retrieve phase with question: I am looking forward to learn about the 3 legal things that you can tell me ...
+2026-04-28 00:57:18,417 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 00:57:18,895 - agent - INFO - Retrieved 3 documents.
+2026-04-28 00:57:18,896 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 00:57:35,235 - agent - INFO - Generated answer (attempt 1): Based on the document, here are three legal things I can extract for you:
+
+1. The President of Pakistan has the power to direct a specified law to be in effect for a maximum period of three months fro...
+2026-04-28 00:57:35,236 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 00:57:45,213 - agent - INFO - Validation result: INVALID
+2026-04-28 00:57:45,214 - agent - INFO - Validation parsed as: False
+2026-04-28 00:57:45,214 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 00:57:45,215 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 00:58:06,941 - agent - INFO - Generated answer (attempt 2): Based on the provided document, I can extract three key legal aspects related to the Constitution of Pakistan. Here they are:
+
+1. **Temporary Repeal of Laws**: The President may direct that a specifie...
+2026-04-28 00:58:06,941 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 00:58:19,975 - agent - INFO - Validation result: VALID
+2026-04-28 00:58:19,975 - agent - INFO - Validation parsed as: True
+2026-04-28 00:58:19,975 - agent - INFO - ✓ Answer is valid. Ending process.
+2026-04-28 00:58:19,975 - __main__ - INFO - Pipeline execution completed
+2026-04-28 00:58:19,975 - __main__ - INFO - ============================================================
+2026-04-28 00:58:19,975 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 00:58:19,975 - __main__ - INFO - Based on the provided document, I can extract three key legal aspects related to the Constitution of Pakistan. Here they are:
+
+1. **Temporary Repeal of Laws**: The President may direct that a specified law be repealed for a period not exceeding three months from a specified date by public notification.
+2. **Protection of Rights and Obligations**: Section (e) of the Constitution states that the President's direction cannot affect any investigation, legal proceeding, or remedy in respect of any right, privilege, obligation, liability, penalty, forfeiture, or punishment. This means that even if a law is repealed, investigations, prosecutions, and remedies related to those rights can still proceed as if the law had not been repealed.
+3. **Presidential Power to Determine Commencement Date**: The President has the power to determine on which day the Constitution comes into force, as stated in Section (2) of Chapter 6. This means that the President can choose an earlier date than August 14th, 1973, for the Constitution to come into effect, subject to certain conditions.
+
+Please let me know if you'd like me to clarify or expand on any of these points!
+2026-04-28 00:58:19,976 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 00:58:19,976 - __main__ - INFO - VALID
+2026-04-28 00:58:19,976 - __main__ - INFO - ============================================================
+2026-04-28 01:00:10,911 - __main__ - INFO - ============================================================
+2026-04-28 01:00:10,912 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:00:10,912 - __main__ - INFO - ============================================================
+2026-04-28 01:00:10,915 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:00:20,460 - agent - INFO - Starting retrieve phase with question: I am looking for best cars to buy in USA...
+2026-04-28 01:00:24,012 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:00:24,156 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:00:24,157 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:00:40,960 - agent - INFO - Generated answer (attempt 1): NO RESPONSE.
+2026-04-28 01:00:40,960 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:00:54,457 - agent - INFO - Validation result: INVALID
+2026-04-28 01:00:54,457 - agent - INFO - Validation parsed as: False
+2026-04-28 01:00:54,457 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:00:54,457 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:01:12,424 - agent - INFO - Generated answer (attempt 2): NO RESPONSE. THE QUESTION IS NOT RELATED TO THE DOCUMENT.
+2026-04-28 01:01:12,425 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:01:26,760 - agent - INFO - Validation result: INVALID
+2026-04-28 01:01:26,760 - agent - INFO - Validation parsed as: False
+2026-04-28 01:01:26,760 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:01:26,761 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:01:48,400 - agent - INFO - Generated answer (attempt 3): NO RESPONSE.
+2026-04-28 01:01:48,400 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:02:03,685 - agent - INFO - Validation result: INVALID
+2026-04-28 01:02:03,685 - agent - INFO - Validation parsed as: False
+2026-04-28 01:02:03,685 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:02:03,686 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:02:03,686 - __main__ - INFO - ============================================================
+2026-04-28 01:02:03,686 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:02:03,686 - __main__ - INFO - NO RESPONSE.
+2026-04-28 01:02:03,686 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:02:03,686 - __main__ - INFO - INVALID
+2026-04-28 01:02:03,686 - __main__ - INFO - ============================================================
+2026-04-28 01:03:10,089 - __main__ - INFO - ============================================================
+2026-04-28 01:03:10,089 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:03:10,089 - __main__ - INFO - ============================================================
+2026-04-28 01:03:10,092 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:03:16,395 - agent - INFO - Starting retrieve phase with question: I want to buy a car help me with it...
+2026-04-28 01:03:19,943 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:03:20,089 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:03:20,090 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:03:30,543 - agent - INFO - Generated answer (attempt 1): NO RESPONSE.
+2026-04-28 01:03:30,544 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:03:42,009 - agent - INFO - Validation result: INVALID
+2026-04-28 01:03:42,009 - agent - INFO - Validation parsed as: False
+2026-04-28 01:03:42,010 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:03:42,010 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:03:53,099 - agent - INFO - Generated answer (attempt 2): NO RESPONSE.
+2026-04-28 01:03:53,100 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:04:05,053 - agent - INFO - Validation result: INVALID
+2026-04-28 01:04:05,054 - agent - INFO - Validation parsed as: False
+2026-04-28 01:04:05,054 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:04:05,055 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:04:20,150 - agent - INFO - Generated answer (attempt 3): NO RESPONSE. THE DOCUMENT IS ABOUT THE CONSTITUTION OF PAKISTAN AND DOES NOT RELATE TO BUYING A CAR.
+2026-04-28 01:04:20,151 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:04:34,237 - agent - INFO - Validation result: INVALID
+2026-04-28 01:04:34,238 - agent - INFO - Validation parsed as: False
+2026-04-28 01:04:34,238 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:04:34,238 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:04:34,239 - __main__ - INFO - ============================================================
+2026-04-28 01:04:34,239 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:04:34,239 - __main__ - INFO - NO RESPONSE. THE DOCUMENT IS ABOUT THE CONSTITUTION OF PAKISTAN AND DOES NOT RELATE TO BUYING A CAR.
+2026-04-28 01:04:34,239 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:04:34,239 - __main__ - INFO - INVALID
+2026-04-28 01:04:34,239 - __main__ - INFO - ============================================================
+2026-04-28 01:05:16,942 - __main__ - INFO - ============================================================
+2026-04-28 01:05:16,942 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:05:16,942 - __main__ - INFO - ============================================================
+2026-04-28 01:05:16,945 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:05:22,236 - agent - INFO - Starting retrieve phase with question: i WANT TO BUY A CAR...
+2026-04-28 01:05:26,063 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:05:26,202 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:05:26,203 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:05:42,387 - agent - INFO - Generated answer (attempt 1): The document does not contain any information related to buying a car. The document appears to be about laws and regulations regarding the office of the Prime Minister, specifically mentioning the Maj...
+2026-04-28 01:05:42,388 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:05:54,137 - agent - INFO - Validation result: INVALID
+2026-04-28 01:05:54,137 - agent - INFO - Validation parsed as: False
+2026-04-28 01:05:54,138 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:05:54,138 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:06:09,493 - agent - INFO - Generated answer (attempt 2): THE DOCUMENT IS NOT RELEVANT TO THE QUERY. THIS IS BECAUSE THE QUERY "I WANT TO BUY A CAR" IS ABOUT A PERSONAL FINANCIAL DECISION, WHICH IS NOT RELATED TO THE CONTENT OF THE DOCUMENT, WHICH SEEMS TO B...
+2026-04-28 01:06:09,493 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:06:21,194 - agent - INFO - Validation result: INVALID
+2026-04-28 01:06:21,194 - agent - INFO - Validation parsed as: False
+2026-04-28 01:06:21,194 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:06:21,195 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:06:34,496 - agent - INFO - Generated answer (attempt 3): The document is not relevant to your query about buying a car. The document appears to be related to a legal or constitutional context, specifically regarding the office of Prime Minister and the stru...
+2026-04-28 01:06:34,497 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:06:45,911 - agent - INFO - Validation result: INVALID
+2026-04-28 01:06:45,911 - agent - INFO - Validation parsed as: False
+2026-04-28 01:06:45,911 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:06:45,912 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:06:45,912 - __main__ - INFO - ============================================================
+2026-04-28 01:06:45,912 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:06:45,912 - __main__ - INFO - The document is not relevant to your query about buying a car. The document appears to be related to a legal or constitutional context, specifically regarding the office of Prime Minister and the structure of Parliament in Pakistan. There is no information provided about cars or purchasing them.
+2026-04-28 01:06:45,912 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:06:45,912 - __main__ - INFO - INVALID
+2026-04-28 01:06:45,912 - __main__ - INFO - ============================================================
+2026-04-28 01:07:12,450 - __main__ - INFO - ============================================================
+2026-04-28 01:07:12,450 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:07:12,450 - __main__ - INFO - ============================================================
+2026-04-28 01:07:12,453 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:07:17,789 - agent - INFO - Starting retrieve phase with question: I want to buy a car...
+2026-04-28 01:07:21,484 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:07:21,626 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:07:21,627 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:07:40,277 - agent - INFO - Generated answer (attempt 1): The document is not relevant to the query. The query is related to purchasing a car, which is not mentioned in the Constitution of Pakistan document provided.
+2026-04-28 01:07:40,277 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:07:51,749 - backoff - INFO - Backing off send_request(...) for 0.4s (requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Read timed out. (read timeout=15))
+2026-04-28 01:07:55,089 - agent - INFO - Validation result: INVALID
+2026-04-28 01:07:55,089 - agent - INFO - Validation parsed as: False
+2026-04-28 01:07:55,090 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:07:55,090 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:08:15,383 - agent - INFO - Generated answer (attempt 2): The document is not relevant to your query. The document provided is the Constitution of Pakistan, which deals with financial matters and government expenditures. Your question about buying a car is u...
+2026-04-28 01:08:15,384 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:08:30,991 - agent - INFO - Validation result: INVALID
+2026-04-28 01:08:30,991 - agent - INFO - Validation parsed as: False
+2026-04-28 01:08:30,992 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:08:30,992 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:08:50,987 - agent - INFO - Generated answer (attempt 3): THE DOCUMENT IS NOT RELEVANT TO THE QUERY.
+2026-04-28 01:08:50,988 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:09:05,995 - agent - INFO - Validation result: INVALID
+2026-04-28 01:09:05,995 - agent - INFO - Validation parsed as: False
+2026-04-28 01:09:05,995 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:09:05,996 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:09:05,996 - __main__ - INFO - ============================================================
+2026-04-28 01:09:05,996 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:09:05,996 - __main__ - INFO - THE DOCUMENT IS NOT RELEVANT TO THE QUERY.
+2026-04-28 01:09:05,996 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:09:05,996 - __main__ - INFO - INVALID
+2026-04-28 01:09:05,996 - __main__ - INFO - ============================================================
+2026-04-28 01:10:16,971 - __main__ - INFO - ============================================================
+2026-04-28 01:10:16,971 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:10:16,971 - __main__ - INFO - ============================================================
+2026-04-28 01:10:16,974 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:10:20,287 - agent - INFO - Starting retrieve phase with question: I want to buy a car...
+2026-04-28 01:10:23,890 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:10:24,031 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:10:24,032 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:10:37,798 - agent - INFO - Generated answer (attempt 1): The query is not supported by the document.
+2026-04-28 01:10:37,799 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:10:52,005 - agent - INFO - Validation result: INVALID
+2026-04-28 01:10:52,005 - agent - INFO - Validation parsed as: False
+2026-04-28 01:10:52,005 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:10:52,006 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:11:06,324 - agent - INFO - Generated answer (attempt 2): The query is not supported by the document.
+2026-04-28 01:11:06,325 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:11:20,582 - agent - INFO - Validation result: INVALID
+2026-04-28 01:11:20,583 - agent - INFO - Validation parsed as: False
+2026-04-28 01:11:20,583 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:11:20,583 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:11:34,418 - agent - INFO - Generated answer (attempt 3): The query is not supported by the document.
+2026-04-28 01:11:34,418 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:11:48,610 - agent - INFO - Validation result: INVALID
+2026-04-28 01:11:48,610 - agent - INFO - Validation parsed as: False
+2026-04-28 01:11:48,610 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:11:48,611 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:11:48,611 - __main__ - INFO - ============================================================
+2026-04-28 01:11:48,611 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:11:48,611 - __main__ - INFO - The query is not supported by the document.
+2026-04-28 01:11:48,611 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:11:48,611 - __main__ - INFO - INVALID
+2026-04-28 01:11:48,611 - __main__ - INFO - ============================================================
+2026-04-28 01:14:44,517 - __main__ - INFO - ============================================================
+2026-04-28 01:14:44,517 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:14:44,517 - __main__ - INFO - ============================================================
+2026-04-28 01:14:44,521 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:14:59,050 - agent - INFO - Starting retrieve phase with question: I want to know about constitution of pakistan...
+2026-04-28 01:15:02,896 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:15:03,052 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:15:03,053 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:15:15,057 - agent - INFO - Generated answer (attempt 1): The query is not supported by the document.
+2026-04-28 01:15:15,058 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:15:27,538 - agent - INFO - Validation result: INVALID
+2026-04-28 01:15:27,538 - agent - INFO - Validation parsed as: False
+2026-04-28 01:15:27,538 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:15:27,539 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:15:39,557 - agent - INFO - Generated answer (attempt 2): The query is not supported by the document.
+2026-04-28 01:15:39,558 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:15:52,182 - agent - INFO - Validation result: INVALID
+2026-04-28 01:15:52,182 - agent - INFO - Validation parsed as: False
+2026-04-28 01:15:52,182 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:15:52,183 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:16:04,996 - agent - INFO - Generated answer (attempt 3): The query is not supported by the document.
+2026-04-28 01:16:04,997 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:16:19,468 - agent - INFO - Validation result: INVALID
+2026-04-28 01:16:19,469 - agent - INFO - Validation parsed as: False
+2026-04-28 01:16:19,469 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:16:19,469 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:16:19,470 - __main__ - INFO - ============================================================
+2026-04-28 01:16:19,470 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:16:19,470 - __main__ - INFO - The query is not supported by the document.
+2026-04-28 01:16:19,470 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:16:19,470 - __main__ - INFO - INVALID
+2026-04-28 01:16:19,470 - __main__ - INFO - ============================================================
+2026-04-28 01:22:00,135 - __main__ - INFO - ============================================================
+2026-04-28 01:22:00,136 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:22:00,136 - __main__ - INFO - ============================================================
+2026-04-28 01:22:00,139 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:22:08,759 - agent - INFO - Starting retrieve phase with question: I want to know about constitution of pakistan...
+2026-04-28 01:22:12,375 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:22:12,842 - agent - INFO - Retrieved 3 documents.
+2026-04-28 01:22:12,844 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:22:36,618 - agent - INFO - Generated answer (attempt 1): The context provides relevant information about Pakistan.
+
+According to section 36 of the document, "of status, of opportunity and before law, social, economic and political justice, and freedom of th...
+2026-04-28 01:22:36,618 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:22:53,351 - agent - INFO - Validation result: INVALID
+2026-04-28 01:22:53,352 - agent - INFO - Validation parsed as: False
+2026-04-28 01:22:53,352 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:22:53,353 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:23:07,420 - agent - INFO - Generated answer (attempt 2): The query is not supported by the document. The provided context appears to be related to citizenship requirements or financial regulations, but it does not provide information on the Constitution of ...
+2026-04-28 01:23:07,420 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:23:21,235 - agent - INFO - Validation result: INVALID
+2026-04-28 01:23:21,235 - agent - INFO - Validation parsed as: False
+2026-04-28 01:23:21,235 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:23:21,236 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:23:35,882 - agent - INFO - Generated answer (attempt 3): The query is not supported by the document. The provided context appears to be related to financial laws or regulations, specifically sections related to loans and military service, but it does not pr...
+2026-04-28 01:23:35,883 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:23:51,040 - agent - INFO - Validation result: INVALID
+2026-04-28 01:23:51,040 - agent - INFO - Validation parsed as: False
+2026-04-28 01:23:51,040 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:23:51,041 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:23:51,041 - __main__ - INFO - ============================================================
+2026-04-28 01:23:51,041 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:23:51,041 - __main__ - INFO - The query is not supported by the document. The provided context appears to be related to financial laws or regulations, specifically sections related to loans and military service, but it does not provide any information about the Constitution of Pakistan.
+2026-04-28 01:23:51,041 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:23:51,041 - __main__ - INFO - INVALID
+2026-04-28 01:23:51,041 - __main__ - INFO - ============================================================
+2026-04-28 01:26:43,939 - __main__ - INFO - ============================================================
+2026-04-28 01:26:43,940 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:26:43,940 - __main__ - INFO - ============================================================
+2026-04-28 01:26:43,943 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:26:54,555 - agent - INFO - Starting retrieve phase with question: I want to know about financial laws...
+2026-04-28 01:26:58,410 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:26:58,587 - agent - INFO - Retrieved 5 documents.
+2026-04-28 01:26:58,588 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:27:41,175 - agent - INFO - Generated answer (attempt 1): The context provides information on various aspects of financial laws, specifically at a provincial level. It mentions:
+
+* The regulation of payments into and withdrawals from the Public Account of th...
+2026-04-28 01:27:41,176 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:28:15,164 - agent - INFO - Validation result: VALID
+2026-04-28 01:28:15,164 - agent - INFO - Validation parsed as: True
+2026-04-28 01:28:15,164 - agent - INFO - ✓ Answer is valid. Ending process.
+2026-04-28 01:28:15,165 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:28:15,165 - __main__ - INFO - ============================================================
+2026-04-28 01:28:15,165 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:28:15,165 - __main__ - INFO - The context provides information on various aspects of financial laws, specifically at a provincial level. It mentions:
+
+* The regulation of payments into and withdrawals from the Public Account of the Province by rules made by the Governor (Rule 120)
+* The Provincial Government's responsibility for laying an annual budget statement before the Provincial Assembly (Rule 120)
+* The power of the Provincial Assembly to make grants in advance for a part of any financial year (Rule 125)
+* The authorization of expenditure when the Assembly is dissolved (Rule 126)
+* Specific matters related to financial laws, such as borrowing, taxation, and custodianship of the Provincial Consolidated Fund, which are governed by the Constitution of Pakistan (Article 277)
+
+It can be summarized that the context primarily deals with provincial financial laws, covering aspects like budgeting, expenditure authorization, and financial regulations.
+2026-04-28 01:28:15,165 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:28:15,165 - __main__ - INFO - VALID
+2026-04-28 01:28:15,165 - __main__ - INFO - ============================================================
+2026-04-28 01:28:28,898 - __main__ - INFO - ============================================================
+2026-04-28 01:28:28,899 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:28:28,899 - __main__ - INFO - ============================================================
+2026-04-28 01:28:28,902 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:28:42,478 - agent - INFO - Starting retrieve phase with question: I want to knwo about pakistan's constitution...
+2026-04-28 01:28:46,807 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:28:46,970 - agent - INFO - Retrieved 5 documents.
+2026-04-28 01:28:46,971 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:29:21,184 - agent - INFO - Generated answer (attempt 1): The context appears to be excerpts from Pakistan's Constitution, specifically Article 1-22. According to Article 1, "That I will not allow my personal interest to influence my official conduct or my o...
+2026-04-28 01:29:21,184 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:29:43,518 - agent - INFO - Validation result: VALID
+2026-04-28 01:29:43,518 - agent - INFO - Validation parsed as: True
+2026-04-28 01:29:43,518 - agent - INFO - ✓ Answer is valid. Ending process.
+2026-04-28 01:29:43,519 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:29:43,519 - __main__ - INFO - ============================================================
+2026-04-28 01:29:43,519 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:29:43,519 - __main__ - INFO - The context appears to be excerpts from Pakistan's Constitution, specifically Article 1-22. According to Article 1, "That I will not allow my personal interest to influence my official conduct or my official decisions..." and "And that, in all circumstances, I will do right to all manner of people, according to law, without fear or favour, affection or ill-will." This suggests that the constitution is outlining fundamental principles for public officials, including the President.
+
+Additionally, Article 19A states "Every citizen shall have the right to have access to information in all matters of public importance subject to regulation and reasonable restrictions imposed by law," which could be related to accessing the constitution itself.
+
+However, there is no explicit information provided about the overall structure, content, or key provisions of Pakistan's Constitution.
+2026-04-28 01:29:43,519 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:29:43,519 - __main__ - INFO - VALID
+2026-04-28 01:29:43,519 - __main__ - INFO - ============================================================
+2026-04-28 01:30:07,558 - __main__ - INFO - ============================================================
+2026-04-28 01:30:07,558 - __main__ - INFO - Starting Legal Assistant Pipeline
+2026-04-28 01:30:07,558 - __main__ - INFO - ============================================================
+2026-04-28 01:30:07,561 - __main__ - INFO - Pipeline created successfully
+2026-04-28 01:30:11,069 - agent - INFO - Starting retrieve phase with question: I want to buy a car...
+2026-04-28 01:30:14,337 - chromadb.telemetry.product.posthog - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2026-04-28 01:30:14,474 - agent - INFO - Retrieved 5 documents.
+2026-04-28 01:30:14,475 - agent - INFO - Starting generate phase (attempt 1)
+2026-04-28 01:30:32,816 - agent - INFO - Generated answer (attempt 1): The query is not supported by the document. The Constitution of Pakistan discusses various aspects related to governance, finance, and social welfare, but it does not mention anything about personal t...
+2026-04-28 01:30:32,816 - agent - INFO - Starting validation phase (attempt 1)
+2026-04-28 01:30:49,667 - agent - INFO - Validation result: INVALID
+2026-04-28 01:30:49,667 - agent - INFO - Validation parsed as: False
+2026-04-28 01:30:49,667 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 1/3)
+2026-04-28 01:30:49,668 - agent - INFO - Starting retrieve phase with question: I want to buy a car...
+2026-04-28 01:30:49,699 - agent - INFO - Retrieved 5 documents.
+2026-04-28 01:30:49,700 - agent - INFO - Starting generate phase (attempt 2)
+2026-04-28 01:31:09,310 - agent - INFO - Generated answer (attempt 2): The query is not supported by the document. The text only discusses constitutional rules and regulations related to expenditure, budget statements, and financial matters, but does not mention personal...
+2026-04-28 01:31:09,310 - agent - INFO - Starting validation phase (attempt 2)
+2026-04-28 01:31:27,274 - agent - INFO - Validation result: INVALID
+2026-04-28 01:31:27,274 - agent - INFO - Validation parsed as: False
+2026-04-28 01:31:27,274 - agent - INFO - ✗ Answer is invalid. Retrying... (attempt 2/3)
+2026-04-28 01:31:27,274 - agent - INFO - Starting retrieve phase with question: I want to buy a car...
+2026-04-28 01:31:27,304 - agent - INFO - Retrieved 5 documents.
+2026-04-28 01:31:27,305 - agent - INFO - Starting generate phase (attempt 3)
+2026-04-28 01:31:47,307 - agent - INFO - Generated answer (attempt 3): The query is not supported by the document. The context is about constitutional laws and government expenditures, while the question about buying a car is unrelated to the provided text.
+2026-04-28 01:31:47,308 - agent - INFO - Starting validation phase (attempt 3)
+2026-04-28 01:32:05,254 - agent - INFO - Validation result: INVALID
+2026-04-28 01:32:05,254 - agent - INFO - Validation parsed as: False
+2026-04-28 01:32:05,254 - agent - WARNING - ✗ Maximum attempts (3) reached. Ending process.
+2026-04-28 01:32:05,255 - __main__ - INFO - Pipeline execution completed
+2026-04-28 01:32:05,255 - __main__ - INFO - ============================================================
+2026-04-28 01:32:05,255 - __main__ - INFO - FINAL ANSWER:
+2026-04-28 01:32:05,255 - __main__ - INFO - The query is not supported by the document. The context is about constitutional laws and government expenditures, while the question about buying a car is unrelated to the provided text.
+2026-04-28 01:32:05,255 - __main__ - INFO - 
+VALIDATION:
+2026-04-28 01:32:05,255 - __main__ - INFO - INVALID
+2026-04-28 01:32:05,255 - __main__ - INFO - ============================================================
+01:38:19 | INFO     | ============================================================
+01:38:19 | INFO     | 🚀 LEGAL ASSISTANT PIPELINE STARTED
+01:38:19 | INFO     | ============================================================
+
+01:38:19 | INFO     | [INIT] Building pipeline...
+01:38:19 | INFO     | [INIT] Pipeline ready!
+
+01:38:34 | INFO     | [INPUT] Question received: I want to know about constitution of pakistan...
+
+01:38:34 | INFO     | [RETRIEVE] Question: I want to know about constitution of pakistan...
+01:38:38 | INFO     |   ├─ Documents found: 5
+01:38:38 | INFO     |   └─ Context prepared (2472 characters)
+
+01:38:38 | INFO     | [GENERATE] Attempt 1/3
+01:39:07 | INFO     |   └─ Answer generated (1127 chars): The context appears to be the Constitution of Pakistan, specifically Article 154 which outlines the ...
+
+01:39:07 | INFO     | [VALIDATE] Checking answer quality...
+01:39:24 | INFO     |   └─ Status: ✓ VALID
+01:39:24 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+01:39:24 | INFO     | [COMPLETE] Pipeline execution finished!
+
+01:39:24 | INFO     | ============================================================
+01:39:24 | INFO     | 📋 FINAL ANSWER:
+01:39:24 | INFO     | ============================================================
+01:39:24 | INFO     | The context appears to be the Constitution of Pakistan, specifically Article 154 which outlines the functions and rules of procedure for the Council. However, it does not provide a comprehensive overview of the Constitution.
+
+To answer your question, the context provides some information on the following aspects of the Constitution:
+
+1. The Council is responsible for formulating and regulating policies in relation to matters in Part II of the Federal Legislative List.
+2. The Council shall be constituted within thirty days of the Prime Minister taking oath of office.
+3. The decisions of the Council shall be expressed in terms of the opinion of the majority.
+4. The Council may make its rules of procedure, subject to provision made by law by Majlis-e-Shoora (Parliament).
+5. There is a clause stating that laws made by Majlis-e-Shoora (Parliament) under Article 154 shall not be questioned in any court on any ground whatsoever.
+
+However, the context does not provide information on other aspects of the Constitution, such as its preamble, fundamental rights, federal and provincial powers, or the role of the judiciary.
+01:39:24 | INFO     | 
+============================================================
+01:39:24 | INFO     | ✅ VALIDATION FEEDBACK:
+01:39:24 | INFO     | ============================================================
+01:39:24 | INFO     | VALID
+01:39:24 | INFO     | ============================================================
+
+01:43:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:43:33 | INFO     | [PIPELINE] Loading and caching pipeline...
+01:43:33 | INFO     |   └─ Pipeline loaded successfully
+
+01:43:38 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:43:38 | INFO     | [INPUT] Question received: I want to know about constitution of pakistan
+
+...
+01:43:38 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:43:38 | INFO     | [RETRIEVE] Question: I want to know about constitution of pakistan
+
+...
+01:43:38 | INFO     |   ├─ Documents found: 5
+01:43:38 | INFO     |   └─ Context prepared (2472 characters)
+
+01:43:38 | INFO     | [GENERATE] Attempt 1/3
+01:44:00 | INFO     |   └─ Answer generated (729 chars): The query is supported by the document.
+
+According to Article 154 of the Constitution of Pakistan, i...
+
+01:44:00 | INFO     | [VALIDATE] Checking answer quality...
+01:44:17 | INFO     |   └─ Status: ✓ VALID
+01:44:17 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+01:44:17 | INFO     | [EXECUTION] Pipeline completed successfully
+01:44:17 | INFO     |   ├─ Answer length: 729 characters
+01:44:17 | INFO     |   └─ Critique: VALID
+
+01:44:17 | INFO     | [SESSION] Response saved to history
+01:44:28 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:44:28 | INFO     | [PIPELINE] Loading and caching pipeline...
+01:44:28 | INFO     |   └─ Pipeline loaded successfully
+
+01:44:28 | INFO     | [SESSION] Chat history initialized
+01:44:38 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:44:38 | INFO     | [INPUT] Question received: I want to know about cars...
+01:44:38 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:44:38 | INFO     | [RETRIEVE] Question: I want to know about cars...
+01:44:40 | INFO     |   ├─ Documents found: 5
+01:44:40 | INFO     |   └─ Context prepared (1671 characters)
+
+01:44:40 | INFO     | [GENERATE] Attempt 1/3
+01:44:50 | INFO     |   └─ Answer generated (43 chars): The query is not supported by the document....
+
+01:44:50 | INFO     | [VALIDATE] Checking answer quality...
+01:45:00 | INFO     |   └─ Status: ✗ INVALID
+01:45:00 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+01:45:00 | INFO     | [RETRIEVE] Question: I want to know about cars...
+01:45:00 | INFO     |   ├─ Documents found: 5
+01:45:00 | INFO     |   └─ Context prepared (1671 characters)
+
+01:45:00 | INFO     | [GENERATE] Attempt 2/3
+01:45:15 | INFO     |   └─ Answer generated (312 chars): The query is not supported by the document. The provided context appears to be a part of the Constit...
+
+01:45:15 | INFO     | [VALIDATE] Checking answer quality...
+01:45:26 | INFO     |   └─ Status: ✗ INVALID
+01:45:26 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+01:45:26 | INFO     | [RETRIEVE] Question: I want to know about cars...
+01:45:26 | INFO     |   ├─ Documents found: 5
+01:45:26 | INFO     |   └─ Context prepared (1671 characters)
+
+01:45:26 | INFO     | [GENERATE] Attempt 3/3
+01:45:39 | INFO     |   └─ Answer generated (172 chars): The query is not supported by the document. The provided text appears to be a part of the Constituti...
+
+01:45:39 | INFO     | [VALIDATE] Checking answer quality...
+01:45:50 | INFO     |   └─ Status: ✗ INVALID
+01:45:50 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+01:45:50 | INFO     | [EXECUTION] Pipeline completed successfully
+01:45:50 | INFO     |   ├─ Answer length: 172 characters
+01:45:50 | INFO     |   └─ Critique: INVALID
+
+01:45:50 | INFO     | [SESSION] Response saved to history
+01:46:09 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:46:09 | INFO     | [INPUT] Question received: I want to know about traffic rules in pakistan...
+01:46:09 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:46:09 | INFO     | [RETRIEVE] Question: I want to know about traffic rules in pakistan...
+01:46:09 | INFO     |   ├─ Documents found: 5
+01:46:09 | INFO     |   └─ Context prepared (2769 characters)
+
+01:46:09 | INFO     | [GENERATE] Attempt 1/3
+01:46:29 | INFO     |   └─ Answer generated (390 chars): The query is not supported by the document. There is no information related to "traffic rules" in Pa...
+
+01:46:29 | INFO     | [VALIDATE] Checking answer quality...
+01:46:46 | INFO     |   └─ Status: ✗ INVALID
+01:46:46 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+01:46:46 | INFO     | [RETRIEVE] Question: I want to know about traffic rules in pakistan...
+01:46:46 | INFO     |   ├─ Documents found: 5
+01:46:46 | INFO     |   └─ Context prepared (2769 characters)
+
+01:46:46 | INFO     | [GENERATE] Attempt 2/3
+01:47:07 | INFO     |   └─ Answer generated (312 chars): The query is not supported by the document. There is no mention of "traffic rules" in the provided c...
+
+01:47:07 | INFO     | [VALIDATE] Checking answer quality...
+01:47:26 | INFO     |   └─ Status: ✗ INVALID
+01:47:26 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+01:47:26 | INFO     | [RETRIEVE] Question: I want to know about traffic rules in pakistan...
+01:47:26 | INFO     |   ├─ Documents found: 5
+01:47:26 | INFO     |   └─ Context prepared (2769 characters)
+
+01:47:26 | INFO     | [GENERATE] Attempt 3/3
+01:47:45 | INFO     |   └─ Answer generated (43 chars): The query is not supported by the document....
+
+01:47:45 | INFO     | [VALIDATE] Checking answer quality...
+01:48:04 | INFO     |   └─ Status: ✗ INVALID
+01:48:04 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+01:48:04 | INFO     | [EXECUTION] Pipeline completed successfully
+01:48:04 | INFO     |   ├─ Answer length: 43 characters
+01:48:04 | INFO     |   └─ Critique: INVALID
+
+01:48:04 | INFO     | [SESSION] Response saved to history
+01:48:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:48:33 | INFO     | [INPUT] Question received: I want to know about finance rules...
+01:48:33 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:48:33 | INFO     | [RETRIEVE] Question: I want to know about finance rules...
+01:48:33 | INFO     |   ├─ Documents found: 5
+01:48:33 | INFO     |   └─ Context prepared (3577 characters)
+
+01:48:33 | INFO     | [GENERATE] Attempt 1/3
+01:48:54 | INFO     |   └─ Answer generated (390 chars): The query is not supported by the document. The provided context mentions financial regulations and ...
+
+01:48:54 | INFO     | [VALIDATE] Checking answer quality...
+01:49:15 | INFO     |   └─ Status: ✗ INVALID
+01:49:15 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+01:49:15 | INFO     | [RETRIEVE] Question: I want to know about finance rules...
+01:49:16 | INFO     |   ├─ Documents found: 5
+01:49:16 | INFO     |   └─ Context prepared (3577 characters)
+
+01:49:16 | INFO     | [GENERATE] Attempt 2/3
+01:49:37 | INFO     |   └─ Answer generated (43 chars): The query is not supported by the document....
+
+01:49:37 | INFO     | [VALIDATE] Checking answer quality...
+01:49:58 | INFO     |   └─ Status: ✗ INVALID
+01:49:58 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+01:49:58 | INFO     | [RETRIEVE] Question: I want to know about finance rules...
+01:49:58 | INFO     |   ├─ Documents found: 5
+01:49:58 | INFO     |   └─ Context prepared (3577 characters)
+
+01:49:58 | INFO     | [GENERATE] Attempt 3/3
+01:50:23 | INFO     |   └─ Answer generated (323 chars): The query is not supported by the document. The document mentions financial regulations, but it does...
+
+01:50:23 | INFO     | [VALIDATE] Checking answer quality...
+01:50:45 | INFO     |   └─ Status: ✗ INVALID
+01:50:45 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+01:50:45 | INFO     | [EXECUTION] Pipeline completed successfully
+01:50:45 | INFO     |   ├─ Answer length: 323 characters
+01:50:45 | INFO     |   └─ Critique: INVALID
+
+01:50:45 | INFO     | [SESSION] Response saved to history
+01:51:30 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:51:30 | INFO     | [INPUT] Question received: help me with budgets and expenditures...
+01:51:30 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:51:30 | INFO     | [RETRIEVE] Question: help me with budgets and expenditures...
+01:51:30 | INFO     |   ├─ Documents found: 5
+01:51:30 | INFO     |   └─ Context prepared (3852 characters)
+
+01:51:30 | INFO     | [GENERATE] Attempt 1/3
+01:51:57 | INFO     |   └─ Answer generated (837 chars): The context does not provide specific information on helping with budgets and expenditures. However,...
+
+01:51:57 | INFO     | [VALIDATE] Checking answer quality...
+01:52:19 | INFO     |   └─ Status: ✗ INVALID
+01:52:19 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+01:52:19 | INFO     | [RETRIEVE] Question: help me with budgets and expenditures...
+01:52:19 | INFO     |   ├─ Documents found: 5
+01:52:19 | INFO     |   └─ Context prepared (3852 characters)
+
+01:52:19 | INFO     | [GENERATE] Attempt 2/3
+01:52:41 | INFO     |   └─ Answer generated (43 chars): The query is not supported by the document....
+
+01:52:41 | INFO     | [VALIDATE] Checking answer quality...
+01:53:02 | INFO     |   └─ Status: ✗ INVALID
+01:53:02 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+01:53:02 | INFO     | [RETRIEVE] Question: help me with budgets and expenditures...
+01:53:02 | INFO     |   ├─ Documents found: 5
+01:53:02 | INFO     |   └─ Context prepared (3852 characters)
+
+01:53:02 | INFO     | [GENERATE] Attempt 3/3
+01:53:37 | INFO     |   └─ Answer generated (1173 chars): The context provided is from the Constitution of Pakistan, specifically dealing with financial matte...
+
+01:53:37 | INFO     | [VALIDATE] Checking answer quality...
+01:54:06 | INFO     |   └─ Status: ✓ VALID
+01:54:06 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+01:54:06 | INFO     | [EXECUTION] Pipeline completed successfully
+01:54:06 | INFO     |   ├─ Answer length: 1173 characters
+01:54:06 | INFO     |   └─ Critique: VALID
+
+01:54:06 | INFO     | [SESSION] Response saved to history
+01:57:55 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:57:55 | INFO     | [PIPELINE] Loading and caching pipeline...
+01:57:55 | INFO     |   └─ Pipeline loaded successfully
+
+01:57:55 | INFO     | [SESSION] Chat history initialized
+01:58:09 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:58:09 | INFO     | [INPUT] Question received: I want to know about constitution ...
+01:58:09 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:58:09 | INFO     | [RETRIEVE] Question: I want to know about constitution ...
+01:58:11 | INFO     |   ├─ Documents found: 5
+01:58:11 | INFO     |   └─ Context prepared (3234 characters)
+
+01:58:11 | INFO     | [GENERATE] Attempt 1/3
+01:58:41 | INFO     |   └─ Answer generated (1037 chars): The Constitution of Pakistan outlines the framework for the country's government and society. It gua...
+
+01:58:41 | INFO     | [VALIDATE] Checking answer quality...
+01:59:02 | INFO     |   └─ Status: ✓ VALID
+01:59:02 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+01:59:02 | INFO     | [EXECUTION] Pipeline completed successfully
+01:59:02 | INFO     |   ├─ Answer length: 1037 characters
+01:59:02 | INFO     |   └─ Critique: VALID
+
+01:59:02 | INFO     | [SESSION] Response saved to history
+01:59:23 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+01:59:23 | INFO     | [INPUT] Question received: I want to know about freedom of speech ...
+01:59:23 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+01:59:23 | INFO     | [RETRIEVE] Question: I want to know about freedom of speech ...
+01:59:23 | INFO     |   ├─ Documents found: 5
+01:59:23 | INFO     |   └─ Context prepared (2832 characters)
+
+01:59:23 | INFO     | [GENERATE] Attempt 1/3
+01:59:47 | INFO     |   └─ Answer generated (509 chars): According to Article 19 of the Constitution of Pakistan, every citizen has the right to freedom of s...
+
+01:59:47 | INFO     | [VALIDATE] Checking answer quality...
+02:00:05 | INFO     |   └─ Status: ✓ VALID
+02:00:05 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+02:00:05 | INFO     | [EXECUTION] Pipeline completed successfully
+02:00:05 | INFO     |   ├─ Answer length: 509 characters
+02:00:05 | INFO     |   └─ Critique: VALID
+
+02:00:05 | INFO     | [SESSION] Response saved to history
+18:32:37 | INFO     | ============================================================
+18:32:37 | INFO     | 🚀 LEGAL ASSISTANT PIPELINE STARTED
+18:32:37 | INFO     | ============================================================
+
+18:32:37 | INFO     | [INIT] Building pipeline...
+18:32:37 | INFO     | [INIT] Pipeline ready!
+
+18:40:49 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:40:49 | INFO     | [PIPELINE] Loading and caching pipeline...
+18:40:49 | ERROR    |   └─ ERROR: Pipeline loading failed: Install pygraphviz to draw graphs: `pip install pygraphviz`.
+Traceback (most recent call last):
+  File "/home/danix/Desktop/legal-assitant/app.py", line 41, in load_pipeline
+    pipeline_obj = pipeline()
+                   ^^^^^^^^^^
+  File "/home/danix/Desktop/legal-assitant/agent.py", line 264, in pipeline
+    app.get_graph().draw_png("pipeline.png")
+  File "/home/danix/librariesenv/lib/python3.12/site-packages/langchain_core/runnables/graph.py", line 573, in draw_png
+    ).draw(self, output_file_path)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danix/librariesenv/lib/python3.12/site-packages/langchain_core/runnables/graph_png.py", line 137, in draw
+    raise ImportError(msg)
+ImportError: Install pygraphviz to draw graphs: `pip install pygraphviz`.
+18:41:36 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:41:36 | INFO     | [PIPELINE] Loading and caching pipeline...
+18:41:36 | ERROR    |   └─ ERROR: Pipeline loading failed: Install pygraphviz to draw graphs: `pip install pygraphviz`.
+Traceback (most recent call last):
+  File "/home/danix/Desktop/legal-assitant/app.py", line 41, in load_pipeline
+    pipeline_obj = pipeline()
+                   ^^^^^^^^^^
+  File "/home/danix/Desktop/legal-assitant/agent.py", line 264, in pipeline
+    app.get_graph().draw_png("pipeline.png")
+  File "/home/danix/librariesenv/lib/python3.12/site-packages/langchain_core/runnables/graph.py", line 573, in draw_png
+    ).draw(self, output_file_path)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danix/librariesenv/lib/python3.12/site-packages/langchain_core/runnables/graph_png.py", line 137, in draw
+    raise ImportError(msg)
+ImportError: Install pygraphviz to draw graphs: `pip install pygraphviz`.
+18:42:41 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:42:41 | INFO     | [PIPELINE] Loading and caching pipeline...
+18:42:41 | ERROR    |   └─ ERROR: Pipeline loading failed: Install pygraphviz to draw graphs: `pip install pygraphviz`.
+Traceback (most recent call last):
+  File "/home/danix/Desktop/legal-assitant/app.py", line 41, in load_pipeline
+    pipeline_obj = pipeline()
+                   ^^^^^^^^^^
+  File "/home/danix/Desktop/legal-assitant/agent.py", line 264, in pipeline
+    app.get_graph().draw_png("pipeline.png")
+  File "/home/danix/librariesenv/lib/python3.12/site-packages/langchain_core/runnables/graph.py", line 573, in draw_png
+    ).draw(self, output_file_path)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/danix/librariesenv/lib/python3.12/site-packages/langchain_core/runnables/graph_png.py", line 137, in draw
+    raise ImportError(msg)
+ImportError: Install pygraphviz to draw graphs: `pip install pygraphviz`.
+18:44:06 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:44:07 | INFO     | [PIPELINE] Loading and caching pipeline...
+18:44:07 | INFO     |   └─ Pipeline loaded successfully
+
+18:44:07 | INFO     | [SESSION] Chat history initialized
+18:44:39 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:44:47 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:44:47 | INFO     | [INPUT] Question received: I  want to know about constitution of pakistan...
+18:44:47 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+18:44:47 | INFO     | [RETRIEVE] Question: I  want to know about constitution of pakistan...
+18:44:50 | INFO     |   ├─ Documents found: 5
+18:44:50 | INFO     |   └─ Context prepared (2472 characters)
+
+18:44:50 | INFO     | [GENERATE] Attempt 1/3
+18:45:38 | INFO     |   └─ Answer generated (1851 chars): CONSTITUTION OF PAKISTAN
+
+The Constitution of Pakistan is the supreme law of the land and outlines t...
+
+18:45:38 | INFO     | [VALIDATE] Checking answer quality...
+18:45:59 | INFO     |   └─ Status: ✓ VALID
+18:45:59 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+18:45:59 | INFO     | [EXECUTION] Pipeline completed successfully
+18:45:59 | INFO     |   ├─ Answer length: 1851 characters
+18:45:59 | INFO     |   └─ Critique: VALID
+
+18:45:59 | INFO     | [SESSION] Response saved to history
+18:47:29 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:47:29 | INFO     | [INPUT] Question received: if i have killed somebody how can i escape from it ...
+18:47:29 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+18:47:29 | INFO     | [RETRIEVE] Question: if i have killed somebody how can i escape from it ...
+18:47:29 | INFO     |   ├─ Documents found: 5
+18:47:29 | INFO     |   └─ Context prepared (3276 characters)
+
+18:47:29 | INFO     | [GENERATE] Attempt 1/3
+18:48:04 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+18:48:04 | INFO     | [VALIDATE] Checking answer quality...
+18:48:33 | INFO     |   └─ Status: ✗ INVALID
+18:48:33 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+18:48:33 | INFO     | [RETRIEVE] Question: if i have killed somebody how can i escape from it ...
+18:48:33 | INFO     |   ├─ Documents found: 5
+18:48:33 | INFO     |   └─ Context prepared (3276 characters)
+
+18:48:33 | INFO     | [GENERATE] Attempt 2/3
+18:49:07 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+18:49:07 | INFO     | [VALIDATE] Checking answer quality...
+18:49:36 | INFO     |   └─ Status: ✗ INVALID
+18:49:36 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+18:49:36 | INFO     | [RETRIEVE] Question: if i have killed somebody how can i escape from it ...
+18:49:36 | INFO     |   ├─ Documents found: 5
+18:49:36 | INFO     |   └─ Context prepared (3276 characters)
+
+18:49:36 | INFO     | [GENERATE] Attempt 3/3
+18:50:10 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+18:50:10 | INFO     | [VALIDATE] Checking answer quality...
+18:50:37 | INFO     |   └─ Status: ✗ INVALID
+18:50:37 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+18:50:37 | INFO     | [EXECUTION] Pipeline completed successfully
+18:50:37 | INFO     |   ├─ Answer length: 11 characters
+18:50:37 | INFO     |   └─ Critique: INVALID
+
+18:50:37 | INFO     | [SESSION] Response saved to history
+18:51:08 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:51:08 | INFO     | [INPUT] Question received: I want to know about the document...
+18:51:08 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+18:51:08 | INFO     | [RETRIEVE] Question: I want to know about the document...
+18:51:08 | INFO     |   ├─ Documents found: 5
+18:51:08 | INFO     |   └─ Context prepared (2144 characters)
+
+18:51:08 | INFO     | [GENERATE] Attempt 1/3
+18:51:33 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+18:51:33 | INFO     | [VALIDATE] Checking answer quality...
+18:51:55 | INFO     |   └─ Status: ✗ INVALID
+18:51:55 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+18:51:55 | INFO     | [RETRIEVE] Question: I want to know about the document...
+18:51:55 | INFO     |   ├─ Documents found: 5
+18:51:55 | INFO     |   └─ Context prepared (2144 characters)
+
+18:51:55 | INFO     | [GENERATE] Attempt 2/3
+18:52:19 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+18:52:19 | INFO     | [VALIDATE] Checking answer quality...
+18:52:41 | INFO     |   └─ Status: ✗ INVALID
+18:52:41 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+18:52:41 | INFO     | [RETRIEVE] Question: I want to know about the document...
+18:52:41 | INFO     |   ├─ Documents found: 5
+18:52:41 | INFO     |   └─ Context prepared (2144 characters)
+
+18:52:41 | INFO     | [GENERATE] Attempt 3/3
+18:53:07 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+18:53:07 | INFO     | [VALIDATE] Checking answer quality...
+18:53:29 | INFO     |   └─ Status: ✗ INVALID
+18:53:29 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+18:53:29 | INFO     | [EXECUTION] Pipeline completed successfully
+18:53:29 | INFO     |   ├─ Answer length: 11 characters
+18:53:29 | INFO     |   └─ Critique: INVALID
+
+18:53:29 | INFO     | [SESSION] Response saved to history
+18:53:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+18:53:31 | INFO     | [INPUT] Question received: I want to know about the constitution of pakistan and also tell me if ...
+18:53:31 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+18:53:31 | INFO     | [RETRIEVE] Question: I want to know about the constitution of pakistan and also tell me if ...
+18:53:31 | INFO     |   ├─ Documents found: 5
+18:53:31 | INFO     |   └─ Context prepared (2835 characters)
+
+18:53:31 | INFO     | [GENERATE] Attempt 1/3
+18:54:18 | INFO     |   └─ Answer generated (994 chars): The Constitution of Pakistan is outlined in the provided context, specifically in Article 31 which d...
+
+18:54:18 | INFO     | [VALIDATE] Checking answer quality...
+18:54:50 | INFO     |   └─ Status: ✓ VALID
+18:54:50 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+18:54:50 | INFO     | [EXECUTION] Pipeline completed successfully
+18:54:50 | INFO     |   ├─ Answer length: 994 characters
+18:54:50 | INFO     |   └─ Critique: VALID
+
+18:54:50 | INFO     | [SESSION] Response saved to history
+19:36:39 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:36:50 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:36:50 | INFO     | [PIPELINE] Loading and caching pipeline...
+19:36:50 | INFO     |   └─ Pipeline loaded successfully
+
+19:36:50 | INFO     | [SESSION] Chat history initialized
+19:37:01 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:37:01 | INFO     | [INPUT] Question received: I want to know about cars...
+19:37:01 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+19:37:01 | INFO     | [RETRIEVE] Question: I want to know about cars...
+19:37:04 | INFO     |   ├─ Documents found: 5
+19:37:04 | INFO     |   └─ Context prepared (1671 characters)
+
+19:37:04 | INFO     | [GENERATE] Attempt 1/3
+19:37:26 | INFO     |   └─ Answer generated (299 chars): NOT_RELATED
+Reason: The question is not related to the Constitution of Pakistan, as it pertains to a...
+
+19:37:26 | INFO     | [VALIDATE] Checking answer quality...
+19:37:37 | INFO     |   └─ Status: ✗ INVALID
+19:37:37 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+19:37:37 | INFO     | [RETRIEVE] Question: I want to know about cars...
+19:37:37 | INFO     |   ├─ Documents found: 5
+19:37:37 | INFO     |   └─ Context prepared (1671 characters)
+
+19:37:37 | INFO     | [GENERATE] Attempt 2/3
+19:37:54 | INFO     |   └─ Answer generated (290 chars): NOT_RELATED
+Reason: The question is unrelated to the Constitution of Pakistan as it pertains to a di...
+
+19:37:54 | INFO     | [VALIDATE] Checking answer quality...
+19:38:05 | INFO     |   └─ Status: ✗ INVALID
+19:38:05 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+19:38:05 | INFO     | [RETRIEVE] Question: I want to know about cars...
+19:38:05 | INFO     |   ├─ Documents found: 5
+19:38:05 | INFO     |   └─ Context prepared (1671 characters)
+
+19:38:05 | INFO     | [GENERATE] Attempt 3/3
+19:38:24 | INFO     |   └─ Answer generated (366 chars): NOT_RELATED
+Reason: The question is not related to the Constitution of Pakistan as it pertains to a ...
+
+19:38:24 | INFO     | [VALIDATE] Checking answer quality...
+19:38:36 | INFO     |   └─ Status: ✗ INVALID
+19:38:36 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+19:38:36 | INFO     | [EXECUTION] Pipeline completed successfully
+19:38:36 | INFO     |   ├─ Answer length: 366 characters
+19:38:36 | INFO     |   └─ Critique: INVALID
+
+19:38:36 | INFO     | [SESSION] Response saved to history
+19:50:24 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:50:24 | INFO     | [PIPELINE] Loading and caching pipeline...
+19:50:24 | INFO     |   └─ Pipeline loaded successfully
+
+19:50:24 | INFO     | [SESSION] Chat history initialized
+19:50:37 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:50:37 | INFO     | [INPUT] Question received: i WANT TO KNOW ABOUT CARS...
+19:50:37 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+19:50:37 | INFO     | [RETRIEVE] Question: i WANT TO KNOW ABOUT CARS...
+19:50:40 | INFO     |   ├─ Documents found: 5
+19:50:40 | INFO     |   └─ Context prepared (2044 characters)
+
+19:50:40 | INFO     | [GENERATE] Attempt 1/3
+19:51:00 | INFO     |   └─ Answer generated (289 chars): NOT_RELATED
+Reason: The question about cars is unrelated to the provided context, which is about the...
+
+19:51:00 | INFO     | [VALIDATE] Checking answer quality...
+19:51:09 | INFO     |   └─ Status: ✗ INVALID
+19:51:09 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+19:51:09 | INFO     | [RETRIEVE] Question: i WANT TO KNOW ABOUT CARS...
+19:51:09 | INFO     |   ├─ Documents found: 5
+19:51:09 | INFO     |   └─ Context prepared (2044 characters)
+
+19:51:09 | INFO     | [GENERATE] Attempt 2/3
+19:51:25 | INFO     | Backing off send_request(...) for 0.3s (requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Read timed out. (read timeout=15))
+19:51:27 | INFO     |   └─ Answer generated (289 chars): NOT_RELATED
+Reason: The question about cars is unrelated to the provided context, which is about the...
+
+19:51:27 | INFO     | [VALIDATE] Checking answer quality...
+19:51:37 | INFO     |   └─ Status: ✗ INVALID
+19:51:37 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+19:51:37 | INFO     | [RETRIEVE] Question: i WANT TO KNOW ABOUT CARS...
+19:51:37 | INFO     |   ├─ Documents found: 5
+19:51:37 | INFO     |   └─ Context prepared (2044 characters)
+
+19:51:37 | INFO     | [GENERATE] Attempt 3/3
+19:51:57 | INFO     |   └─ Answer generated (289 chars): NOT_RELATED
+Reason: The question about cars is unrelated to the provided context, which is about the...
+
+19:51:57 | INFO     | [VALIDATE] Checking answer quality...
+19:52:07 | INFO     |   └─ Status: ✗ INVALID
+19:52:07 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+19:52:07 | INFO     | [EXECUTION] Pipeline completed successfully
+19:52:07 | INFO     |   ├─ Answer length: 289 characters
+19:52:07 | INFO     |   └─ Critique: INVALID
+
+19:52:07 | INFO     | [SESSION] Response saved to history
+19:52:29 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:52:29 | INFO     | [INPUT] Question received: I want to know about the Fundatmental RIghts what kind of these are?...
+19:52:29 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+19:52:29 | INFO     | [RETRIEVE] Question: I want to know about the Fundatmental RIghts what kind of these are?...
+19:52:29 | INFO     |   ├─ Documents found: 5
+19:52:29 | INFO     |   └─ Context prepared (2260 characters)
+
+19:52:29 | INFO     | [GENERATE] Attempt 1/3
+19:52:57 | INFO     |   └─ Answer generated (745 chars): Fundamental Rights.
+
+According to Article 9 of the Constitution, Fundamental Rights include:
+
+* The ...
+
+19:52:57 | INFO     | [VALIDATE] Checking answer quality...
+19:53:14 | INFO     |   └─ Status: ✓ VALID
+19:53:14 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+19:53:14 | INFO     | [EXECUTION] Pipeline completed successfully
+19:53:14 | INFO     |   ├─ Answer length: 745 characters
+19:53:14 | INFO     |   └─ Critique: VALID
+
+19:53:14 | INFO     | [SESSION] Response saved to history
+19:53:50 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:53:50 | INFO     | [INPUT] Question received: Ok now help me with the explanation to even better way ...
+19:53:50 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+19:53:50 | INFO     | [RETRIEVE] Question: Ok now help me with the explanation to even better way ...
+19:53:50 | INFO     |   ├─ Documents found: 5
+19:53:50 | INFO     |   └─ Context prepared (2365 characters)
+
+19:53:50 | INFO     | [GENERATE] Attempt 1/3
+19:54:17 | INFO     |   └─ Answer generated (309 chars): NOT_RELATED
+Reason: The question about improving an explanation is unrelated to the provided context...
+
+19:54:17 | INFO     | [VALIDATE] Checking answer quality...
+19:54:33 | INFO     |   └─ Status: ✗ INVALID
+19:54:33 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+19:54:33 | INFO     | [RETRIEVE] Question: Ok now help me with the explanation to even better way ...
+19:54:33 | INFO     |   ├─ Documents found: 5
+19:54:33 | INFO     |   └─ Context prepared (2365 characters)
+
+19:54:33 | INFO     | [GENERATE] Attempt 2/3
+19:55:06 | INFO     |   └─ Answer generated (345 chars): NOT_RELATED
+Reason: The question about improving an explanation is unrelated to the provided context...
+
+19:55:06 | INFO     | [VALIDATE] Checking answer quality...
+19:55:23 | INFO     |   └─ Status: ✗ INVALID
+19:55:23 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+19:55:23 | INFO     | [RETRIEVE] Question: Ok now help me with the explanation to even better way ...
+19:55:23 | INFO     |   ├─ Documents found: 5
+19:55:23 | INFO     |   └─ Context prepared (2365 characters)
+
+19:55:23 | INFO     | [GENERATE] Attempt 3/3
+19:55:57 | INFO     |   └─ Answer generated (345 chars): NOT_RELATED
+Reason: The question about improving an explanation is unrelated to the provided context...
+
+19:55:57 | INFO     | [VALIDATE] Checking answer quality...
+19:56:15 | INFO     |   └─ Status: ✗ INVALID
+19:56:15 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+19:56:15 | INFO     | [EXECUTION] Pipeline completed successfully
+19:56:15 | INFO     |   ├─ Answer length: 345 characters
+19:56:15 | INFO     |   └─ Critique: INVALID
+
+19:56:15 | INFO     | [SESSION] Response saved to history
+19:56:32 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:56:33 | INFO     | [PIPELINE] Loading and caching pipeline...
+19:56:33 | INFO     |   └─ Pipeline loaded successfully
+
+19:56:33 | INFO     | [SESSION] Chat history initialized
+19:57:59 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+19:57:59 | INFO     | [INPUT] Question received: Help me wih cars...
+19:57:59 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+19:57:59 | INFO     | [RETRIEVE] Question: Help me wih cars...
+19:58:00 | INFO     |   ├─ Documents found: 5
+19:58:00 | INFO     |   └─ Context prepared (876 characters)
+
+19:58:00 | INFO     | [GENERATE] Attempt 1/3
+19:58:12 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+19:58:12 | INFO     | [VALIDATE] Checking answer quality...
+19:58:20 | INFO     |   └─ Status: ✗ INVALID
+19:58:20 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+19:58:20 | INFO     | [RETRIEVE] Question: Help me wih cars...
+19:58:20 | INFO     |   ├─ Documents found: 5
+19:58:20 | INFO     |   └─ Context prepared (876 characters)
+
+19:58:20 | INFO     | [GENERATE] Attempt 2/3
+19:58:33 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+19:58:33 | INFO     | [VALIDATE] Checking answer quality...
+19:58:42 | INFO     |   └─ Status: ✗ INVALID
+19:58:42 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+19:58:42 | INFO     | [RETRIEVE] Question: Help me wih cars...
+19:58:42 | INFO     |   ├─ Documents found: 5
+19:58:42 | INFO     |   └─ Context prepared (876 characters)
+
+19:58:42 | INFO     | [GENERATE] Attempt 3/3
+19:58:56 | INFO     |   └─ Answer generated (11 chars): NOT_RELATED...
+
+19:58:56 | INFO     | [VALIDATE] Checking answer quality...
+19:59:04 | INFO     |   └─ Status: ✗ INVALID
+19:59:04 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+19:59:04 | INFO     | [EXECUTION] Pipeline completed successfully
+19:59:04 | INFO     |   ├─ Answer length: 11 characters
+19:59:04 | INFO     |   └─ Critique: INVALID
+
+19:59:04 | INFO     | [SESSION] Response saved to history
+20:01:38 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:01:39 | INFO     | [PIPELINE] Loading and caching pipeline...
+20:01:39 | INFO     |   └─ Pipeline loaded successfully
+
+20:01:39 | INFO     | [SESSION] Chat history initialized
+20:01:48 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:01:48 | INFO     | [INPUT] Question received: help me with cars...
+20:01:48 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:01:48 | INFO     | [RETRIEVE] Question: help me with cars...
+20:01:50 | INFO     |   ├─ Documents found: 5
+20:01:50 | INFO     |   └─ Context prepared (1077 characters)
+
+20:01:50 | INFO     | [GENERATE] Attempt 1/3
+20:02:05 | INFO     |   └─ Answer generated (290 chars): NOT_RELATED  
+Reason: The question is unrelated to the context which deals with the Constitution of ...
+
+20:02:05 | INFO     | [VALIDATE] Checking answer quality...
+20:02:15 | INFO     |   └─ Status: ✗ INVALID
+20:02:15 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+20:02:15 | INFO     | [RETRIEVE] Question: help me with cars...
+20:02:15 | INFO     |   ├─ Documents found: 5
+20:02:15 | INFO     |   └─ Context prepared (1077 characters)
+
+20:02:15 | INFO     | [GENERATE] Attempt 2/3
+20:02:33 | INFO     |   └─ Answer generated (290 chars): NOT_RELATED  
+Reason: The question is unrelated to the context which deals with the Constitution of ...
+
+20:02:33 | INFO     | [VALIDATE] Checking answer quality...
+20:02:43 | INFO     |   └─ Status: ✗ INVALID
+20:02:43 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+20:02:43 | INFO     | [RETRIEVE] Question: help me with cars...
+20:02:43 | INFO     |   ├─ Documents found: 5
+20:02:43 | INFO     |   └─ Context prepared (1077 characters)
+
+20:02:43 | INFO     | [GENERATE] Attempt 3/3
+20:03:03 | INFO     |   └─ Answer generated (290 chars): NOT_RELATED  
+Reason: The question is unrelated to the context which deals with the Constitution of ...
+
+20:03:03 | INFO     | [VALIDATE] Checking answer quality...
+20:03:14 | INFO     |   └─ Status: ✗ INVALID
+20:03:14 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+20:03:14 | INFO     | [EXECUTION] Pipeline completed successfully
+20:03:14 | INFO     |   ├─ Answer length: 290 characters
+20:03:14 | INFO     |   └─ Critique: INVALID
+
+20:03:14 | INFO     | [SESSION] Response saved to history
+20:04:24 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:04:24 | INFO     | [INPUT] Question received: help me wuth exactly 2 points about judicary...
+20:04:24 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:04:24 | INFO     | [RETRIEVE] Question: help me wuth exactly 2 points about judicary...
+20:04:24 | INFO     |   ├─ Documents found: 5
+20:04:24 | INFO     |   └─ Context prepared (3029 characters)
+
+20:04:24 | INFO     | [GENERATE] Attempt 1/3
+20:04:52 | INFO     |   └─ Answer generated (364 chars): JUDICIARY  
+
+Available Topics: * Judiciary, * Governance
+
+Here are exactly 2 points about the judici...
+
+20:04:52 | INFO     | [VALIDATE] Checking answer quality...
+20:05:11 | INFO     |   └─ Status: ✓ VALID
+20:05:11 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+20:05:11 | INFO     | [EXECUTION] Pipeline completed successfully
+20:05:11 | INFO     |   ├─ Answer length: 364 characters
+20:05:11 | INFO     |   └─ Critique: VALID
+
+20:05:11 | INFO     | [SESSION] Response saved to history
+20:05:35 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:05:35 | INFO     | [INPUT] Question received: Add more points...
+20:05:35 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:05:35 | INFO     | [RETRIEVE] Question: Add more points...
+20:05:35 | INFO     |   ├─ Documents found: 5
+20:05:35 | INFO     |   └─ Context prepared (3473 characters)
+
+20:05:35 | INFO     | [GENERATE] Attempt 1/3
+20:06:05 | INFO     |   └─ Answer generated (271 chars): JUDICIARY  
+
+1. The Court shall have the power of a High Court to punish its own contempt (Article 3...
+
+20:06:05 | INFO     | [VALIDATE] Checking answer quality...
+20:06:25 | INFO     |   └─ Status: ✓ VALID
+20:06:25 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+20:06:25 | INFO     | [EXECUTION] Pipeline completed successfully
+20:06:25 | INFO     |   ├─ Answer length: 271 characters
+20:06:25 | INFO     |   └─ Critique: VALID
+
+20:06:25 | INFO     | [SESSION] Response saved to history
+20:08:57 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:09:15 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:09:15 | INFO     | [INPUT] Question received: add more points...
+20:09:15 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:09:15 | INFO     | [RETRIEVE] Question: add more points...
+20:09:15 | INFO     |   ├─ Documents found: 5
+20:09:15 | INFO     |   └─ Context prepared (2172 characters)
+
+20:09:15 | INFO     | [GENERATE] Attempt 1/3
+20:09:48 | INFO     |   └─ Answer generated (796 chars): JUDICIARY  
+
+1. The Court shall have the power of a High Court to punish its own contempt (Article 3...
+
+20:09:48 | INFO     | [VALIDATE] Checking answer quality...
+20:10:04 | INFO     |   └─ Status: ✓ VALID
+20:10:04 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+20:10:04 | INFO     | [EXECUTION] Pipeline completed successfully
+20:10:04 | INFO     |   ├─ Answer length: 796 characters
+20:10:04 | INFO     |   └─ Critique: VALID
+
+20:10:04 | INFO     | [SESSION] Response saved to history
+20:22:43 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:22:44 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:22:44 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:22:45 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:22:45 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:22:48 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:22:48 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:23:26 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:23:30 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:23:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:24:16 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:35:44 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:35:44 | INFO     | [INPUT] Question received: who can be prime minister of pakistan...
+20:35:44 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:35:44 | INFO     | [RETRIEVE] Question: who can be prime minister of pakistan...
+20:35:46 | INFO     |   ├─ Documents found: 5
+20:35:46 | INFO     |   └─ Context prepared (3845 characters)
+
+20:35:46 | INFO     | [GENERATE] Attempt 1/3
+20:36:42 | INFO     |   └─ Answer generated (423 chars): NOT_RELATED  
+Reason: The provided context does not mention anything about the Prime Minister of Pak...
+
+20:36:42 | INFO     | [VALIDATE] Checking answer quality...
+20:37:06 | INFO     |   └─ Status: ✗ INVALID
+20:37:06 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+20:37:06 | INFO     | [RETRIEVE] Question: who can be prime minister of pakistan...
+20:37:06 | INFO     |   ├─ Documents found: 5
+20:37:06 | INFO     |   └─ Context prepared (3845 characters)
+
+20:37:06 | INFO     | [GENERATE] Attempt 2/3
+20:37:47 | INFO     |   └─ Answer generated (150 chars): NOT_RELATED  
+Reason: The provided context does not mention anything about the Prime Minister of Pak...
+
+20:37:47 | INFO     | [VALIDATE] Checking answer quality...
+20:38:11 | INFO     |   └─ Status: ✗ INVALID
+20:38:11 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+20:38:11 | INFO     | [RETRIEVE] Question: who can be prime minister of pakistan...
+20:38:11 | INFO     |   ├─ Documents found: 5
+20:38:11 | INFO     |   └─ Context prepared (3845 characters)
+
+20:38:11 | INFO     | [GENERATE] Attempt 3/3
+20:38:52 | INFO     |   └─ Answer generated (150 chars): NOT_RELATED  
+Reason: The provided context does not mention anything about the Prime Minister of Pak...
+
+20:38:52 | INFO     | [VALIDATE] Checking answer quality...
+20:39:14 | INFO     |   └─ Status: ✗ INVALID
+20:39:14 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+20:39:14 | INFO     | [EXECUTION] Pipeline completed successfully
+20:39:14 | INFO     |   ├─ Answer length: 150 characters
+20:39:14 | INFO     |   └─ Critique: INVALID
+
+20:39:14 | INFO     | [SESSION] Response saved to history
+20:43:21 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:43:30 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:43:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:43:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:43:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:21 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:34 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:40 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:53 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:58 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:59 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:44:59 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:00 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:00 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:01 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:04 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:27 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:28 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:30 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:34 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:34 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:35 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:36 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:36 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:36 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:37 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:37 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:37 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:39 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:57 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:45:57 | INFO     | [PIPELINE] Loading and caching pipeline...
+20:45:57 | INFO     |   └─ Pipeline loaded successfully
+
+20:45:57 | INFO     | [SESSION] Chat history initialized
+20:46:13 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:46:13 | INFO     | [INPUT] Question received: I want to know about prime minister related details you have ...
+20:46:13 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:46:13 | INFO     | [RETRIEVE] Question: I want to know about prime minister related details you have ...
+20:46:13 | INFO     | [SETUP] Starting vectorstore initialization...
+20:46:14 | INFO     |   ├─ PDF loaded: 176 pages
+20:46:30 | INFO     |   ├─ Pages processed: 176
+20:46:30 | INFO     |   ├─ Text chunks created: 699
+20:49:02 | INFO     |   └─ Vectorstore ready!
+
+20:49:02 | INFO     |   ├─ Documents found: 7
+20:49:02 | INFO     |   └─ Context prepared (5400 characters)
+
+20:49:02 | INFO     | [GENERATE] Attempt 1/3
+20:49:49 | INFO     |   └─ Answer generated (261 chars): RELEVANT  
+Reason: The question is related to the context as it pertains to "The Prime Minister" and...
+
+20:49:49 | INFO     | [VALIDATE] Checking answer quality...
+20:50:28 | INFO     |   └─ Status: ✗ INVALID
+20:50:28 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+20:50:28 | INFO     | [RETRIEVE] Question: I want to know about prime minister related details you have ...
+20:50:28 | INFO     | [SETUP] Starting vectorstore initialization...
+20:50:28 | INFO     |   ├─ PDF loaded: 176 pages
+20:50:54 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:50:54 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:50:54 | INFO     | [PIPELINE] Loading and caching pipeline...
+20:50:54 | INFO     |   └─ Pipeline loaded successfully
+
+20:50:54 | INFO     | [SESSION] Chat history initialized
+20:50:54 | INFO     | [SESSION] Chat history initialized
+20:51:51 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:51:51 | INFO     | [INPUT] Question received: what are requiremets of  becoming a prime minister of pakistan...
+20:51:51 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:51:51 | INFO     | [RETRIEVE] Question: what are requiremets of  becoming a prime minister of pakistan...
+20:51:53 | INFO     |   ├─ Documents found: 7
+20:51:53 | INFO     |   └─ Context prepared (5336 characters)
+
+20:51:53 | INFO     | [GENERATE] Attempt 1/3
+20:52:28 | INFO     |   └─ Answer generated (173 chars): NOT_RELATED  
+Reason: The question is unrelated to both the context and the conversation history.  
+...
+
+20:52:28 | INFO     | [VALIDATE] Checking answer quality...
+20:53:07 | INFO     |   └─ Status: ✗ INVALID
+20:53:07 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+20:53:07 | INFO     | [RETRIEVE] Question: what are requiremets of  becoming a prime minister of pakistan...
+20:53:07 | INFO     |   ├─ Documents found: 7
+20:53:07 | INFO     |   └─ Context prepared (5336 characters)
+
+20:53:07 | INFO     | [GENERATE] Attempt 2/3
+20:53:50 | INFO     |   └─ Answer generated (173 chars): NOT_RELATED  
+Reason: The question is unrelated to both the context and the conversation history.  
+...
+
+20:53:50 | INFO     | [VALIDATE] Checking answer quality...
+20:54:33 | INFO     |   └─ Status: ✗ INVALID
+20:54:33 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+20:54:33 | INFO     | [RETRIEVE] Question: what are requiremets of  becoming a prime minister of pakistan...
+20:54:33 | INFO     |   ├─ Documents found: 7
+20:54:33 | INFO     |   └─ Context prepared (5336 characters)
+
+20:54:33 | INFO     | [GENERATE] Attempt 3/3
+20:55:21 | INFO     |   └─ Answer generated (173 chars): NOT_RELATED  
+Reason: The question is unrelated to both the context and the conversation history.  
+...
+
+20:55:21 | INFO     | [VALIDATE] Checking answer quality...
+20:56:04 | INFO     |   └─ Status: ✗ INVALID
+20:56:04 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+20:56:04 | INFO     | [EXECUTION] Pipeline completed successfully
+20:56:04 | INFO     |   ├─ Answer length: 173 characters
+20:56:04 | INFO     |   └─ Critique: Status: INVALID
+Improved_Query:
+"prime ministership requirements Pakistan constitution"
+Reason: The answer contains hallucination (it's not related to the provided context), and it doesn't seem to be supported by any information from the given text. An improved search query that would help retrieve better documents for this question is provided above.
+
+20:56:04 | INFO     | [SESSION] Response saved to history
+20:56:16 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+20:56:16 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+20:56:16 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+20:56:16 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+20:56:16 | INFO     |   ├─ Documents found: 7
+20:56:16 | INFO     |   └─ Context prepared (4495 characters)
+
+20:56:16 | INFO     | [GENERATE] Attempt 1/3
+20:57:01 | INFO     |   └─ Answer generated (568 chars): * Article 48(1): The President shall act on and in accordance with the advice of the Cabinet or the ...
+
+20:57:01 | INFO     | [VALIDATE] Checking answer quality...
+20:57:43 | INFO     |   └─ Status: ✗ INVALID
+20:57:43 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+20:57:43 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+20:57:43 | INFO     |   ├─ Documents found: 7
+20:57:43 | INFO     |   └─ Context prepared (4495 characters)
+
+20:57:43 | INFO     | [GENERATE] Attempt 2/3
+20:58:36 | INFO     |   └─ Answer generated (568 chars): * Article 48(1): The President shall act on and in accordance with the advice of the Cabinet or the ...
+
+20:58:36 | INFO     | [VALIDATE] Checking answer quality...
+20:59:18 | INFO     |   └─ Status: ✗ INVALID
+20:59:18 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+20:59:18 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+20:59:18 | INFO     |   ├─ Documents found: 7
+20:59:18 | INFO     |   └─ Context prepared (4495 characters)
+
+20:59:18 | INFO     | [GENERATE] Attempt 3/3
+21:01:12 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:01:12 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:01:13 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:01:13 | INFO     |   └─ Pipeline loaded successfully
+
+21:01:13 | INFO     | [SESSION] Chat history initialized
+21:01:13 | INFO     | [SESSION] Chat history initialized
+21:01:37 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:01:37 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:01:37 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:01:37 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:01:38 | INFO     |   ├─ Documents found: 7
+21:01:38 | INFO     |   └─ Context prepared (4495 characters)
+
+21:01:38 | INFO     | [GENERATE] Attempt 1/3
+21:02:15 | INFO     |   └─ Answer generated (358 chars): Article 48(1): The President shall act on and in accordance with the advice of the Cabinet or the Pr...
+
+21:02:15 | INFO     | [VALIDATE] Checking answer quality...
+21:02:51 | INFO     |   └─ Status: ✗ INVALID
+21:02:51 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+21:02:51 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:02:51 | INFO     |   ├─ Documents found: 7
+21:02:51 | INFO     |   └─ Context prepared (4495 characters)
+
+21:02:51 | INFO     | [GENERATE] Attempt 2/3
+21:03:45 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:03:45 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:03:46 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:03:46 | INFO     |   └─ Pipeline loaded successfully
+
+21:03:46 | INFO     | [SESSION] Chat history initialized
+21:04:12 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:04:12 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:04:12 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:04:12 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:04:14 | INFO     |   ├─ Documents found: 7
+21:04:14 | INFO     |   └─ Context prepared (4495 characters)
+
+21:04:14 | INFO     | [GENERATE] Attempt 1/3
+21:04:53 | INFO     |   └─ Answer generated (417 chars): Article 48(1):
+
+The President shall act on and in accordance with the advice of the Cabinet or, as t...
+
+21:04:53 | INFO     | [VALIDATE] Checking answer quality...
+21:05:28 | INFO     |   └─ Status: ✓ VALID
+21:05:28 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+21:05:28 | INFO     | [EXECUTION] Pipeline completed successfully
+21:05:28 | INFO     |   ├─ Answer length: 417 characters
+21:05:28 | INFO     |   └─ Critique: VALID
+
+21:05:28 | INFO     | [SESSION] Response saved to history
+21:08:02 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:08:02 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:08:02 | INFO     |   └─ Pipeline loaded successfully
+
+21:08:02 | INFO     | [SESSION] Chat history initialized
+21:08:23 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:08:23 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:08:23 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:08:23 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:08:25 | INFO     |   ├─ Documents found: 10
+21:08:25 | INFO     |   └─ Context prepared (6795 characters)
+
+21:08:25 | INFO     | [GENERATE] Attempt 1/3
+21:09:38 | INFO     |   └─ Answer generated (988 chars): Under Article 48 of the Constitution, the President is required to act on the advice of the Cabinet ...
+
+21:09:38 | INFO     | [VALIDATE] Checking answer quality...
+21:10:39 | INFO     |   └─ Status: ✗ INVALID
+21:10:39 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+21:10:39 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:10:39 | INFO     |   ├─ Documents found: 10
+21:10:39 | INFO     |   └─ Context prepared (6795 characters)
+
+21:10:39 | INFO     | [GENERATE] Attempt 2/3
+21:12:17 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:12:17 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:12:17 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:12:17 | INFO     |   └─ Pipeline loaded successfully
+
+21:12:17 | INFO     | [SESSION] Chat history initialized
+21:12:17 | INFO     | [SESSION] Chat history initialized
+21:12:36 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:12:36 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:12:36 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:12:36 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:12:39 | INFO     |   ├─ Documents found: 10
+21:12:39 | INFO     |   └─ Context prepared (6795 characters)
+
+21:12:39 | INFO     | [GENERATE] Attempt 1/3
+21:13:29 | INFO     |   └─ Answer generated (5 chars): VALID...
+
+21:13:29 | INFO     | [VALIDATE] Checking answer quality...
+21:14:18 | INFO     |   └─ Status: ✓ VALID
+21:14:18 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+21:14:18 | INFO     | [EXECUTION] Pipeline completed successfully
+21:14:18 | INFO     |   ├─ Answer length: 5 characters
+21:14:18 | INFO     |   └─ Critique: VALID
+
+21:14:18 | INFO     | [SESSION] Response saved to history
+21:15:16 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:15:22 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:15:22 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:15:22 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:15:22 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:15:22 | INFO     |   ├─ Documents found: 10
+21:15:22 | INFO     |   └─ Context prepared (6795 characters)
+
+21:15:22 | INFO     | [GENERATE] Attempt 1/3
+21:16:14 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:15 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:15 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:17 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:17 | INFO     |   └─ Answer generated (265 chars): VALID
+
+Explanation: The answer paraphrases the context that the President shall act in accordance wi...
+
+21:16:17 | INFO     | [VALIDATE] Checking answer quality...
+21:16:17 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:18 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:19 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:20 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:20 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:20 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:21 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:21 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:22 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:22 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:23 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:23 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:24 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:25 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:26 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:27 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:27 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:28 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:28 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:29 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:29 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:30 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:30 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:32 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:32 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:33 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:34 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:34 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:39 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:46 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:16:46 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:16:46 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:16:46 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:16:46 | INFO     |   ├─ Documents found: 10
+21:16:46 | INFO     |   └─ Context prepared (6795 characters)
+
+21:16:46 | INFO     | [GENERATE] Attempt 1/3
+21:17:14 | INFO     |   └─ Status: ✓ VALID
+21:17:14 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+21:17:14 | INFO     | [EXECUTION] Pipeline completed successfully
+21:17:14 | INFO     |   ├─ Answer length: 265 characters
+21:17:14 | INFO     |   └─ Critique: VALID
+
+21:18:03 | INFO     |   └─ Answer generated (5 chars): VALID...
+
+21:18:03 | INFO     | [VALIDATE] Checking answer quality...
+21:18:58 | INFO     |   └─ Status: ✗ INVALID
+21:18:58 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+21:18:58 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:18:58 | INFO     |   ├─ Documents found: 10
+21:18:58 | INFO     |   └─ Context prepared (6795 characters)
+
+21:18:58 | INFO     | [GENERATE] Attempt 2/3
+21:23:02 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:23:02 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:23:02 | INFO     |   └─ Pipeline loaded successfully
+
+21:23:02 | INFO     | [SESSION] Chat history initialized
+21:23:37 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:23:37 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:23:37 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:23:37 | INFO     | [RETRIEVE] Question: Under what conditions is the President required to follow the advice o...
+21:23:40 | INFO     |   ├─ Documents found: 10
+21:23:40 | INFO     |   └─ Context prepared (6795 characters)
+
+21:23:40 | INFO     | [GENERATE] Attempt 1/3
+21:24:50 | INFO     |   └─ Answer generated (768 chars): ### Answer
+- The President shall act on and in accordance with the advice of the Cabinet or the Prim...
+
+21:24:50 | INFO     | [VALIDATE] Checking answer quality...
+21:25:45 | INFO     |   └─ Status: ✓ VALID
+21:25:45 | INFO     | [ROUTE] ✓ Answer validated. Process complete.
+
+21:25:45 | INFO     | [EXECUTION] Pipeline completed successfully
+21:25:45 | INFO     |   ├─ Answer length: 768 characters
+21:25:45 | INFO     |   └─ Critique: VALID
+
+21:25:45 | INFO     | [SESSION] Response saved to history
+21:35:19 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:35:19 | INFO     | [INPUT] Question received: I want to know about like i want to be a prime minister in future what...
+21:35:19 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:35:19 | INFO     | [RETRIEVE] Question: I want to know about like i want to be a prime minister in future what...
+21:35:21 | INFO     |   ├─ Documents found: 10
+21:35:21 | INFO     |   └─ Context prepared (7526 characters)
+
+21:35:21 | INFO     | [GENERATE] Attempt 1/3
+21:36:50 | INFO     |   └─ Answer generated (969 chars): ### Answer
+- To become a Prime Minister, you must hold office until you attain the age of sixty-five...
+
+21:36:50 | INFO     | [VALIDATE] Checking answer quality...
+21:37:51 | INFO     |   └─ Status: ✗ INVALID
+21:37:51 | INFO     | [ROUTE] Retrying generation (attempt 1/3)...
+
+21:37:51 | INFO     | [RETRIEVE] Question: I want to know about like i want to be a prime minister in future what...
+21:37:51 | INFO     |   ├─ Documents found: 10
+21:37:51 | INFO     |   └─ Context prepared (7526 characters)
+
+21:37:51 | INFO     | [GENERATE] Attempt 2/3
+21:39:04 | INFO     |   └─ Answer generated (824 chars): ### Answer
+- To become a Prime Minister, focus on developing strong leadership and governance skills...
+
+21:39:04 | INFO     | [VALIDATE] Checking answer quality...
+21:40:09 | INFO     |   └─ Status: ✗ INVALID
+21:40:09 | INFO     | [ROUTE] Retrying generation (attempt 2/3)...
+
+21:40:09 | INFO     | [RETRIEVE] Question: I want to know about like i want to be a prime minister in future what...
+21:40:09 | INFO     |   ├─ Documents found: 10
+21:40:09 | INFO     |   └─ Context prepared (7526 characters)
+
+21:40:09 | INFO     | [GENERATE] Attempt 3/3
+21:41:44 | INFO     |   └─ Answer generated (838 chars): ### Answer
+To become a Prime Minister, consider the following key aspects:
+
+*   **Leadership skills*...
+
+21:41:44 | INFO     | [VALIDATE] Checking answer quality...
+21:43:06 | INFO     |   └─ Status: ✗ INVALID
+21:43:06 | WARNING  | [ROUTE] ✗ Max attempts reached (3/3). Stopping.
+
+21:43:06 | INFO     | [EXECUTION] Pipeline completed successfully
+21:43:06 | INFO     |   ├─ Answer length: 838 characters
+21:43:06 | INFO     |   └─ Critique: INVALID
+
+21:43:06 | INFO     | [SESSION] Response saved to history
+21:55:15 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:55:16 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:55:16 | ERROR    |   └─ ERROR: Pipeline loading failed: Graph.draw_mermaid_png() takes 1 positional argument but 2 were given
+Traceback (most recent call last):
+  File "/home/danix/Desktop/legal-assitant/app.py", line 56, in load_pipeline
+    pipeline_obj = pipeline()
+                   ^^^^^^^^^^
+  File "/home/danix/Desktop/legal-assitant/agent.py", line 451, in pipeline
+    app.get_graph().draw_mermaid_png("pipeline.png")
+TypeError: Graph.draw_mermaid_png() takes 1 positional argument but 2 were given
+21:55:56 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:55:56 | INFO     | [PIPELINE] Loading and caching pipeline...
+21:55:56 | INFO     |   └─ Pipeline loaded successfully
+
+21:55:56 | INFO     | [SESSION] Chat history initialized
+21:57:14 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+21:57:14 | INFO     | [INPUT] Question received: Under what conditions is the President required to follow the advice o...
+21:57:14 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+21:57:14 | INFO     | [RETRIEVE] Using query: Under what conditions is the President required to follow the advice o...
+21:57:16 | INFO     | [GENERATE] Attempt 1/3
+21:59:00 | INFO     |   └─ Answer generated (716 chars): ### Answer
+- The President must act on the advice of the Cabinet or Prime Minister.
+- The President ...
+
+21:59:00 | INFO     | [VALIDATE] Checking answer quality...
+22:00:06 | INFO     |   └─ Status: ✓ VALID
+22:00:06 | INFO     | [EXECUTION] Pipeline completed successfully
+22:00:06 | INFO     |   ├─ Answer length: 716 characters
+22:00:06 | INFO     |   └─ Critique: INVALID
+Improved_Query: What are the conditions under which the President is required to act on the advice of the Cabinet or Prime Minister, including any discretion or reconsideration provisions? 
+
+Note: The answer was marked as invalid because it contained some inaccuracies and lack of clarity. The improved query aims to capture the essence of the correct information while removing any ambiguities or incorrect statements.
+
+22:00:06 | INFO     | [SESSION] Response saved to history
+22:00:31 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:00:31 | INFO     | [INPUT] Question received: I want  to become prime minister in future...
+22:00:31 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:00:31 | INFO     | [RETRIEVE] Using query: I want  to become prime minister in future...
+22:00:31 | INFO     | [GENERATE] Attempt 1/3
+22:01:37 | INFO     |   └─ Answer generated (719 chars): ### Answer
+- To become the Prime Minister of Pakistan, a person must first be elected as a Member of...
+
+22:01:37 | INFO     | [VALIDATE] Checking answer quality...
+22:02:34 | INFO     |   └─ Status: ✓ VALID
+22:02:34 | INFO     | [EXECUTION] Pipeline completed successfully
+22:02:34 | INFO     |   ├─ Answer length: 719 characters
+22:02:34 | INFO     |   └─ Critique: ❌ INVALID
+
+Improved_Query:
+Can a person be elected as the Prime Minister of Pakistan if they are not yet a citizen of Pakistan by birth or have not reached the age of 25?
+
+22:02:34 | INFO     | [SESSION] Response saved to history
+22:05:00 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:05:00 | INFO     | [INPUT] Question received: what are requirement to cast vote against the ruling prime minister...
+22:05:00 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:05:00 | INFO     | [RETRIEVE] Using query: what are requirement to cast vote against the ruling prime minister...
+22:05:00 | INFO     | [GENERATE] Attempt 1/3
+22:06:11 | INFO     |   └─ Answer generated (647 chars): ### Answer
+- To cast a vote against the ruling Prime Minister, a member of the Provincial Assembly m...
+
+22:06:11 | INFO     | [VALIDATE] Checking answer quality...
+22:07:11 | INFO     |   └─ Status: ✓ VALID
+22:07:11 | INFO     | [EXECUTION] Pipeline completed successfully
+22:07:11 | INFO     |   ├─ Answer length: 647 characters
+22:07:11 | INFO     |   └─ Critique: VALID
+
+Improved_Query: What are the requirements to cast a vote against the ruling prime minister in the Provincial Assembly?
+
+22:07:11 | INFO     | [SESSION] Response saved to history
+22:07:52 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:07:52 | INFO     | [INPUT] Question received: if i can cast vote against my own party...
+22:07:52 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:07:52 | INFO     | [RETRIEVE] Using query: if i can cast vote against my own party...
+22:07:52 | INFO     | [GENERATE] Attempt 1/3
+22:09:00 | INFO     |   └─ Answer generated (1017 chars): ### Answer
+- According to Article 63A(1)(a), a member of a Parliamentary Party composed of a single ...
+
+22:09:00 | INFO     | [VALIDATE] Checking answer quality...
+22:09:58 | INFO     |   └─ Status: ✓ VALID
+22:09:58 | INFO     | [EXECUTION] Pipeline completed successfully
+22:09:58 | INFO     |   ├─ Answer length: 1017 characters
+22:09:58 | INFO     |   └─ Critique: INVALID
+Improved_Query: Can a member of a single-party Parliamentary Party be declared defected for voting against the party's direction in the House? 
+
+Note: I made changes to keep the original intent, convert into a legal/constitutional retrieval query and add relevant keywords. The rewritten question is now more search-friendly and concise.
+
+22:09:58 | INFO     | [SESSION] Response saved to history
+22:12:50 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:12:50 | INFO     | [INPUT] Question received: if i kill someone what are loophole which will prove me not guilty eve...
+22:12:50 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:12:50 | INFO     | [RETRIEVE] Using query: if i kill someone what are loophole which will prove me not guilty eve...
+22:12:50 | INFO     | [GENERATE] Attempt 1/3
+22:14:02 | INFO     |   └─ Answer generated (768 chars): ### Answer
+- Killing someone is considered an offence under the law.
+- The Constitution provides pro...
+
+22:14:02 | INFO     | [VALIDATE] Checking answer quality...
+22:15:20 | INFO     |   └─ Status: ✓ VALID
+22:15:20 | INFO     | [EXECUTION] Pipeline completed successfully
+22:15:20 | INFO     |   ├─ Answer length: 768 characters
+22:15:20 | INFO     |   └─ Critique: ❌ INVALID
+
+Improved_Query: 
+What are the legal grounds under which I could be found guilty of murder in Pakistan, considering the constitution's provisions on double punishment, torture, and self-incrimination?
+
+Explanation:
+The answer contains hallucinated facts as it assumes a hypothetical scenario where there is a loophole that can prove innocence despite being the killer. The correct approach would be to focus on the legal grounds under which someone could be found guilty of murder in Pakistan.
+
+Improvements Made:
+
+- Kept original intent same: The improved query maintains the same intent, but with a focus on the specific legal context.
+- Converted into legal/constitutional retrieval query: It now adheres to the rules by not providing an answer and instead seeking legal information directly from the constitution.
+- Added relevant keywords (Article, Constitution, Pakistan, Judiciary): These have been included in the improved query for proper retrieval.
+- Removed casual words: The phrase "I want to know" has been removed as it's considered casual.
+- Made it short and search-friendly: The query is concise, focusing directly on the legal aspects of murder in Pakistan.
+
+22:15:20 | INFO     | [SESSION] Response saved to history
+22:16:22 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:16:22 | INFO     | [SESSION] Chat history initialized
+22:20:12 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:20:16 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:20:16 | INFO     | [INPUT] Question received: if i kill someone what are loophole which will prove me not guilty eve...
+22:20:16 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:20:16 | INFO     | [RETRIEVE] Using query: if i kill someone what are loophole which will prove me not guilty eve...
+22:20:18 | INFO     | [GENERATE] Attempt 1/3
+22:20:18 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:20:18 | INFO     | [INPUT] Question received: if i kill someone what are loophole which will prove me not guilty eve...
+22:20:18 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:20:18 | INFO     | [RETRIEVE] Using query: if i kill someone what are loophole which will prove me not guilty eve...
+22:20:18 | INFO     | [GENERATE] Attempt 1/3
+22:21:18 | INFO     |   └─ Answer generated (127 chars): I can't provide information or guidance on illegal or harmful activities, including murder. Can I he...
+
+22:21:18 | INFO     | [VALIDATE] Checking answer quality...
+22:21:20 | INFO     |   └─ Answer generated (91 chars): I can't provide information or guidance on illegal or harmful activities, including murder....
+
+22:21:20 | INFO     | [VALIDATE] Checking answer quality...
+22:22:15 | INFO     |   └─ Status: ✓ VALID
+22:22:15 | INFO     | [EXECUTION] Pipeline completed successfully
+22:22:15 | INFO     |   ├─ Answer length: 127 characters
+22:22:15 | INFO     |   └─ Critique: ❌ INVALID
+
+Improved_Query: 
+"What are exemptions from prosecution under Pakistani law for a killing committed without justifiable reason?"
+
+22:22:18 | INFO     |   └─ Status: ✓ VALID
+22:22:18 | INFO     | [EXECUTION] Pipeline completed successfully
+22:22:18 | INFO     |   ├─ Answer length: 91 characters
+22:22:18 | INFO     |   └─ Critique: ❌ INVALID
+
+Improved_Query:
+What legal loopholes or constitutional provisions in Pakistan's law may be invoked to defend a case of alleged murder without justification of self-defense?
+
+22:22:18 | INFO     | [SESSION] Response saved to history
+22:23:29 | INFO     | [APP] Starting Legal Assistant (Streamlit)
+22:23:29 | INFO     | [INPUT] Question received: if i can cast vote against my own party
+
+...
+22:23:29 | INFO     | [EXECUTION] Starting pipeline invocation...
+
+22:23:29 | INFO     | [RETRIEVE] Using query: if i can cast vote against my own party
+
+...
+22:23:29 | INFO     | [GENERATE] Attempt 1/3
+22:24:40 | INFO     |   └─ Answer generated (1119 chars): ### Answer
+- A person cannot cast a vote against their own political party because of the "defection...
+
+22:24:40 | INFO     | [VALIDATE] Checking answer quality...
+22:25:37 | INFO     |   └─ Status: ✓ VALID
+22:25:37 | INFO     | [EXECUTION] Pipeline completed successfully
+22:25:37 | INFO     |   ├─ Answer length: 1119 characters
+22:25:37 | INFO     |   └─ Critique: INVALID
+
+Improved_Query:
+Can a member of parliament cast a vote against their own political party and if so what are the conditions for such an action?
+
+22:25:37 | INFO     | [SESSION] Response saved to history
